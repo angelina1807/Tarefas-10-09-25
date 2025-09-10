@@ -1,0 +1,6 @@
+@Tarefas09._09._25_HostAddress = http://localhost:5104
+
+GET {{Tarefas09._09._25_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
